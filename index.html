@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Student feedback form</title>
+	<link rel="stylesheet" type="text/css" href="feedback.css">
+</head>
+<body>
+<h1>Student Feedback Form</h1><br>
+Full Name:<br>
+<input type="text" name=""><br>
+Email:<br>
+<input type="email" name=""><br>
+Password:<br>
+<input type="password" name=""><br>
+Gender:<br>
+<input type="radio" name="gender" ><label>Male</label>
+<input type="radio" name="gender" ><label>Female</label>
+<input type="radio" name="gender" ><label>Other</label><br><br>
+<label>Course Interests:</label><br>
+<input type="checkbox" name=""><label>Web Programming</label><br>
+<input type="checkbox" name=""><label>Database</label><br>
+<input type="checkbox" name=""><label>Django</label><br><br>
+Select a Region:<br>
+<select id="region" name="region">
+	<option value="">--select Region--</option>
+	<option value="tigray">tigray</option>
+	<option value="amhara">amhara</option>
+	<option value="oromo">oromo</option>
+	<option value="afar">afar</option>
+	<option value="somali">somali</option>
+</select><br><br>
+<label for="Comments">Comments and Suggestions:</label><br>
+<textarea id="Comments" name="Comments"
+ cols="60" rows="5" placeholder="Write your feedback here..."></textarea><br><br>
+ <button>submit</button>
+</body>
+</html>
